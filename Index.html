@@ -1,0 +1,190 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nosso Casamento</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --lilas: #b79ac8;
+      --lilas-claro: #efe6f5;
+      --dourado: #c9a24d;
+      --dourado-claro: #f5e9c8;
+      --texto: #3a2d3f;
+    }* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--texto);
+  background: linear-gradient(to bottom, var(--lilas-claro), #ffffff);
+}
+
+header {
+  background: linear-gradient(135deg, var(--lilas), var(--dourado));
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+nav {
+  background: white;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dourado);
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--lilas);
+}
+
+section {
+  padding: 70px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: var(--dourado);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.info-grid div {
+  background: var(--lilas-claro);
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+}
+
+.info-grid strong {
+  color: var(--dourado);
+}
+
+.rsvp {
+  text-align: center;
+}
+
+.rsvp button {
+  background: linear-gradient(135deg, var(--dourado), var(--lilas));
+  border: none;
+  color: white;
+  padding: 15px 35px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+footer {
+  background: var(--texto);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+footer span {
+  color: var(--dourado);
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+  nav {
+    flex-wrap: wrap;
+  }
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>Maria & João</h1>
+    <p>Estamos prontos para o nosso conto de fadas</p>
+  </header>  <nav>
+    <a href="#historia">Nossa História</a>
+    <a href="#cerimonia">Cerimônia</a>
+    <a href="#festa">Festa</a>
+    <a href="#presentes">Presentes</a>
+    <a href="#rsvp">Confirmação</a>
+  </nav>  <section id="historia">
+    <h2>Nossa História</h2>
+    <div class="card">
+      <p>Como todo conto de fadas, a nossa história começou de forma simples e se transformou em algo extraordinário. Aqui você pode contar a trajetória do casal, momentos marcantes e o pedido de casamento.</p>
+    </div>
+  </section>  <section id="cerimonia">
+    <h2>Cerimônia</h2>
+    <div class="info-grid">
+      <div>
+        <strong>Data</strong>
+        <p>00/00/2026</p>
+      </div>
+      <div>
+        <strong>Horário</strong>
+        <p>16h00</p>
+      </div>
+      <div>
+        <strong>Local</strong>
+        <p>Igreja dos Sonhos</p>
+      </div>
+    </div>
+  </section>  <section id="festa">
+    <h2>Recepção</h2>
+    <div class="card">
+      <p>A recepção acontecerá logo após a cerimônia, em um ambiente preparado para celebrar o amor, a alegria e esse momento único com todos vocês.</p>
+    </div>
+  </section>  <section id="presentes">
+    <h2>Lista de Presentes</h2>
+    <div class="card">
+      <p>Em breve disponibilizaremos os links da nossa lista de presentes. Sua presença já é o nosso maior presente!</p>
+    </div>
+  </section>  <section id="rsvp">
+    <h2>Confirmação de Presença</h2>
+    <div class="card rsvp">
+      <p>Por favor, confirme sua presença até 00/00/2026.</p>
+      <button>Confirmar Presença</button>
+    </div>
+  </section>  <footer>
+    <p>Com amor, <span>Maria & João</span> ✨</p>
+  </footer></body>
+</html>
